@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>500 - Something Went Wrong</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1d2b64, #f8cdda);
+      color: #fff;
+      text-align: center;
+    }
+    h1 {
+      font-size: 10rem;
+      margin: 0;
+      animation: glow 2s infinite alternate;
+    }
+    h2 {
+      font-size: 2rem;
+      margin: 10px 0;
+    }
+    p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+    button {
+      background: none;
+      border: 2px solid #fff;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-size: 1rem;
+      color: #fff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      background: #fff;
+      color: #1d2b64;
+    }
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #fff, 0 0 20px #ff6b6b, 0 0 40px #845ef7; }
+      to   { text-shadow: 0 0 20px #fff, 0 0 30px #ff8787, 0 0 60px #9775fa; }
+    }
+  </style>
+</head>
+<body>
+  <h1>503</h1>
+  <h2>Something Went Wrong</h2>
+  <p>Our server ran into a problem. Please try again later.</p>
+  <button onclick="history.back()">⬅ Go Back</button>
+</body>
+</html>
